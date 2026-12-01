@@ -119,6 +119,8 @@ Python, pandas, NumPy, scikit-learn, matplotlib, Streamlit, pytest, Ruff, GitHub
 
 - Self-reported survey answers from one country and one survey period; undiagnosed cases look healthy.
 - No external or clinical validation.
+- The calibration method was changed after the first full run, based on validation data,
+  so the test set has been evaluated twice.
 - A single threshold treats age groups very differently; see the model card.
 - Load only model files you trained yourself; they are Python pickles.
 
